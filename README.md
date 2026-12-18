@@ -133,7 +133,7 @@ A student-led community.
 
 - Community of 600+ in the first week.
 - Workshop contributions.
-- Media team contribution at HackDriven's 24-hour hackathon.
+
 
 ---
 
